@@ -1,0 +1,24 @@
+*.log
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+
+# Готовый .cfe пока не публикуется (решение о выкладывании отложено)
+/dist/
+
+# Локальная XML-выгрузка исходников расширения (в дистрибутив не входит)
+/Catalogs/
+/CommonModules/
+/Constants/
+/DataProcessors/
+/Enums/
+/HTTPServices/
+/InformationRegisters/
+/Languages/
+/Roles/
+/ScheduledJobs/
+/SessionParameters/
+/Subsystems/
+/Configuration.xml
+/ConfigDumpInfo.xml
